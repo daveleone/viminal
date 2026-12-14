@@ -1,0 +1,37 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/vim",
+    "crates/term",
+    "crates/ui",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0 OR MIT"
+
+[workspace.dependencies]
+vim = { path = "crates/vim" }
+term = { path = "crates/term" }
+
+alacritty_terminal = "0.26.0"
+gpui = "0.3.0"
+gpui_platform = "0.3.0"
+
+async-channel = "2"
+bitflags = "2"
+dirs = "6"
+parking_lot = "0.12"
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+thiserror = "2"
+toml = "0.8"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+unicode-width = "0.2"
+
+[profile.dev]
+# Keep dependencies optimized enough that GPUI rendering feels snappy in debug builds
+[profile.dev.package."*"]
+opt-level = 2

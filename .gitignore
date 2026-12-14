@@ -1,0 +1,7 @@
+/target
+/PLAN.md
+/docs
+**/*.rs.bk
+*.pdb
+.DS_Store
+Thumbs.db

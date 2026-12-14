@@ -1,0 +1,57 @@
+# Viminal example configuration
+# Copy to:
+#   Windows: %APPDATA%\viminal\viminal.toml
+#   macOS:   ~/Library/Application Support/viminal/viminal.toml
+#   Linux:   ~/.config/viminal/viminal.toml
+
+# Built-in themes: "tokyo-night", "gruvbox-dark", "catppuccin-mocha", "nord", "light"
+theme = "tokyo-night"
+
+[font]
+# Leave omitted to use the platform default monospace font
+# family = "JetBrains Mono"
+size = 14.0
+line_height = 1.35
+
+[shell]
+# Leave omitted to auto-detect pwsh/powershell on Windows or $SHELL on macOS/Linux
+# program = "pwsh"
+# args = []
+integration = true
+start_in_normal_mode = true
+
+[scrollback]
+lines = 10000
+
+[vim]
+timeout_ms = 1000
+clipboard_unnamedplus = true
+
+[ui]
+# WCAG 2.1 minimum contrast ratio (1.0 disables adjustment; 4.5 enforces WCAG AA)
+min_contrast = 1.0
+visual_bell = true
+bell_duration_ms = 120
+# Workspace navigation chrome: "sidebar" or "topbar" (live toggle via <C-Space>b or header icon)
+tab_layout = "sidebar"
+sidebar_width = 196.0
+show_single_tab = true
+
+[hints]
+alphabet = "asdfghjklqwertyuiopz"
+
+# Optional custom regex hint rules (matched before built-in URL/path/SHA rules)
+# [[hints.rules]]
+# name = "jira"
+# pattern = "[A-Z]{2,}-\\d+"
+#
+# [[hints.rules]]
+# name = "ipv4"
+# pattern = "\\b(?:\\d{1,3}\\.){3}\\d{1,3}\\b"
+
+[keys.normal]
+# "<leader>y" = "yio"
+# "<leader>u" = "yiu"
+
+[keys.visual]
+# "<leader>y" = "y"
